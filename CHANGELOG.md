@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## [Unreleased]
 
+## [1.0.3] — 2026-08-07
+
+### Compatibility
+
+- Added support for GNOME Shell 51
+- `shell-version` in `metadata.json` now covers `["46", "47", "48", "49", "50", "51"]`
+
 ## [1.0.2] — 2026-05-11
 
 ### Code Quality
@@ -128,7 +135,8 @@ First public release of Hara Hachi Bu, a GNOME Shell extension for unified Quick
 - Translated error messages and user-facing strings
 - RTL-safe styling in preferences and Quick Settings UI
 
-[Unreleased]: https://github.com/ZviBaratz/hara-hachi-bu/compare/v1.0.2...HEAD
+[Unreleased]: https://github.com/ZviBaratz/hara-hachi-bu/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/ZviBaratz/hara-hachi-bu/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/ZviBaratz/hara-hachi-bu/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/ZviBaratz/hara-hachi-bu/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/ZviBaratz/hara-hachi-bu/releases/tag/v1.0.0
